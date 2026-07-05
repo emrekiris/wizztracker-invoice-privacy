@@ -1,0 +1,120 @@
+<title>WizzTracker Invoice — Support</title>
+<style>
+  :root{
+    --ink:#171a2b;--ink-soft:#454a63;--muted:#7b8199;--line:#e6e8f2;
+    --bg:#fbfbfe;--card:#ffffff;--accent:#3d5afe;--accent-soft:#eef1ff;--maxw:44rem;
+  }
+  *{box-sizing:border-box}body{margin:0}
+  .page{
+    background:radial-gradient(120% 60% at 50% -10%, #eef1ff 0%, rgba(238,241,255,0) 60%),var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;padding:0 20px 96px;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto}
+  header.masthead{padding:56px 0 28px;border-bottom:1px solid var(--line);margin-bottom:14px}
+  .brand{display:inline-flex;align-items:center;gap:11px;margin-bottom:26px}
+  .mark{width:34px;height:34px;border-radius:9px;
+    background:linear-gradient(150deg,#5b74ff,#3d5afe 60%,#2a3fd6);
+    box-shadow:0 6px 16px rgba(61,90,254,.32);flex:none}
+  .brand b{font-size:15px;font-weight:650;letter-spacing:-.01em}
+  h1{font-size:2.15rem;line-height:1.12;margin:0 0 12px;letter-spacing:-.025em;font-weight:720;text-wrap:balance}
+  .sub{color:var(--muted);font-size:1.02rem;margin:0}
+  .langbar{display:flex;gap:6px;margin:26px 0 6px}
+  .langbar button{font:inherit;font-size:.9rem;font-weight:620;cursor:pointer;
+    border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+    padding:8px 18px;border-radius:999px;transition:.15s}
+  .langbar button:hover{border-color:#c9cef0}
+  .langbar button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;
+    box-shadow:0 4px 12px rgba(61,90,254,.28)}
+  .langbar button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+  h2{font-size:1.16rem;font-weight:680;letter-spacing:-.015em;margin:38px 0 10px}
+  p{margin:0 0 14px;color:var(--ink-soft)}
+  .lead{color:var(--ink);font-size:1.05rem}
+  .contact-card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:24px;margin:22px 0;box-shadow:0 1px 3px rgba(20,25,60,.04)}
+  .contact-card a{display:inline-flex;align-items:center;gap:9px;
+    background:var(--accent-soft);color:#2a3fd6;font-weight:650;
+    padding:11px 18px;border-radius:11px;text-decoration:none;font-size:1.05rem}
+  .contact-card a:hover{background:#e4e9ff}
+  .contact-card p{margin:0 0 14px}
+  details{border:1px solid var(--line);border-radius:12px;padding:2px 18px;margin-bottom:10px;background:var(--card)}
+  details[open]{box-shadow:0 1px 3px rgba(20,25,60,.04)}
+  summary{cursor:pointer;font-weight:620;padding:15px 0;color:var(--ink);list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";float:right;color:var(--accent);font-weight:700;font-size:1.2em}
+  details[open] summary::after{content:"–"}
+  details p{padding-bottom:14px;margin:0}
+  a.inline{color:var(--accent);text-decoration:none;font-weight:560}
+  a.inline:hover{text-decoration:underline}
+  footer{margin-top:52px;padding-top:22px;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
+  .lang{display:none}.lang.active{display:block}
+  @media (max-width:520px){body{font-size:16px}h1{font-size:1.8rem}}
+</style>
+
+<div class="page"><div class="wrap">
+  <header class="masthead">
+    <div class="brand"><span class="mark"></span><b>WizzTracker - Invoice</b></div>
+    <h1 data-t="title">Support</h1>
+    <p class="sub" data-t="sub">We're here to help — reach out any time.</p>
+  </header>
+
+  <nav class="langbar" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="tr" aria-pressed="false">Türkçe</button>
+  </nav>
+
+  <!-- EN -->
+  <section class="lang active" id="en">
+    <p class="lead">Questions, feedback, or need a hand with WizzTracker Invoice? Email us and we'll get back to you as soon as we can — usually within 1–2 business days.</p>
+    <div class="contact-card">
+      <p><b>Contact us</b></p>
+      <a href="mailto:emrekiris@outlook.com?subject=WizzTracker%20Invoice%20Support">✉ emrekiris@outlook.com</a>
+    </div>
+
+    <h2>Frequently asked</h2>
+    <details><summary>How do I invite my team?</summary><p>Open your workspace, go to Members, and share your invite code. Teammates enter it to join and you can assign each a role.</p></details>
+    <details><summary>Can I change the display currency?</summary><p>Yes. In Settings, choose your currency. Balances, invoices, and PDF exports convert using live exchange rates.</p></details>
+    <details><summary>How do I export an invoice or statement as PDF?</summary><p>Open the invoice or an account, tap Share / Export, and a branded PDF is generated that you can send or save.</p></details>
+    <details><summary>Is my data backed up?</summary><p>Your data is securely stored and synced in the cloud, so it stays available across your devices when you sign in.</p></details>
+    <details><summary>How do I delete my account and data?</summary><p>Email us at the address above and we'll permanently delete your account and associated data.</p></details>
+
+    <p style="margin-top:26px">See also our <a class="inline" href="./">Privacy Policy</a>.</p>
+  </section>
+
+  <!-- TR -->
+  <section class="lang" id="tr">
+    <p class="lead">WizzTracker Invoice ile ilgili sorun, öneri ya da yardıma mı ihtiyacın var? Bize e-posta gönder, en kısa sürede dönüş yapalım — genellikle 1–2 iş günü içinde.</p>
+    <div class="contact-card">
+      <p><b>Bize ulaşın</b></p>
+      <a href="mailto:emrekiris@outlook.com?subject=WizzTracker%20Invoice%20Destek">✉ emrekiris@outlook.com</a>
+    </div>
+
+    <h2>Sık sorulanlar</h2>
+    <details><summary>Ekibimi nasıl davet ederim?</summary><p>Çalışma alanını aç, Üyeler'e git ve davet kodunu paylaş. Ekip arkadaşların kodu girerek katılır, her birine rol atayabilirsin.</p></details>
+    <details><summary>Görüntü para birimini değiştirebilir miyim?</summary><p>Evet. Ayarlar'dan para birimini seç. Bakiyeler, faturalar ve PDF çıktıları canlı döviz kuruyla çevrilir.</p></details>
+    <details><summary>Faturayı veya ekstreyi PDF olarak nasıl dışa aktarırım?</summary><p>Faturayı ya da bir cariyi aç, Paylaş / Dışa Aktar'a dokun; markalı bir PDF oluşturulur, gönderebilir veya kaydedebilirsin.</p></details>
+    <details><summary>Verilerim yedekleniyor mu?</summary><p>Verilerin bulutta güvenle saklanır ve senkronlanır; giriş yaptığında tüm cihazlarında erişilebilir kalır.</p></details>
+    <details><summary>Hesabımı ve verilerimi nasıl silerim?</summary><p>Yukarıdaki adresten bize yaz; hesabını ve ilgili tüm verilerini kalıcı olarak silelim.</p></details>
+
+    <p style="margin-top:26px">Ayrıca <a class="inline" href="./">Gizlilik Politikamıza</a> bakabilirsin.</p>
+  </section>
+
+  <footer><span data-t="foot">© 2026 WizzTracker Invoice</span></footer>
+</div></div>
+
+<script>
+  var T={
+    en:{title:"Support",sub:"We're here to help — reach out any time.",foot:"© 2026 WizzTracker Invoice"},
+    tr:{title:"Destek",sub:"Yardıma hazırız — istediğin an ulaş.",foot:"© 2026 WizzTracker Invoice"}
+  };
+  var btns=document.querySelectorAll('.langbar button');
+  function setLang(l){
+    document.querySelectorAll('.lang').forEach(function(s){s.classList.toggle('active',s.id===l)});
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false')});
+    document.querySelectorAll('[data-t]').forEach(function(el){
+      var k=el.getAttribute('data-t');if(T[l][k])el.textContent=T[l][k]});
+    document.documentElement.lang=l;
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setLang(b.dataset.lang)})});
+</script>
